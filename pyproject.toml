@@ -1,0 +1,23 @@
+[project]
+name = "background"
+version = "0.0.0"
+description = "A typed background processes management system"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "BSD"}
+authors = [
+    {name = "Yuri Ximenes", email = "ximenesyuri@gmx.ie"},
+]
+dependencies = {
+    "typed @ git+https://github.com/ximenesyuri/typed",
+    "utils @ git+https://github.com/ximenesyuri/utils"
+}
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["background*"]
+
